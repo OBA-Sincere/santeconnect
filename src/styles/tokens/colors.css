@@ -1,0 +1,44 @@
+/* ============================================================
+   tokens/colors.css — SantéConnect color system
+   « Clinique épuré / Chaleureux public » — cream + santé green
+   + or congolais accent, with a strict 3-level severity scale.
+   ============================================================ */
+
+:root {
+  /* ---- Surfaces (warm cream → white) ---- */
+  --bg:           #F2EADB;
+  --bg-2:         #EDE3CF;
+  --surface:      #FFFFFF;
+  --surface-2:    #FBF6EC;
+  --surface-3:    #F6EFE0;
+
+  /* ---- Brand green (primary) ---- */
+  --green:        #1F7A5A;
+  --green-2:      #2F8D68;
+  --green-700:    #195F47;
+  --green-soft:   #E7F1EC;
+  --green-soft-2: #D7E8DF;
+
+  /* ---- Or congolais (secondary accent — use sparingly) ---- */
+  --or:           #D39A2B;
+  --or-deep:      #B07F22;
+  --or-soft:      #F6E9CB;
+
+  /* ---- Severity scale — the ONLY meaning of these hues ---- */
+  --ok:           #1F7A5A;
+  --amber:        #C98A2B;
+  --amber-soft:   #F6E7C9;
+  --red:          #C14B3B;
+  --red-2:        #A93B2D;
+  --red-soft:     #F6E0DB;
+
+  /* ---- Ink (text) ---- */
+  --ink:          #16261F;
+  --ink-2:        #3E4E46;
+  --muted:        #6B7A71;
+  --muted-2:      #8B978E;
+
+  /* ---- Lines ---- */
+  --line:         #E3E8E5;
+  --line-warm:    #E7DCC6;
+}

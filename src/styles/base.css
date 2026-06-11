@@ -1,0 +1,54 @@
+/* ============================================================
+   base.css — reset, document defaults, utilities, motion
+   ============================================================ */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button { font-family: inherit; cursor: pointer; }
+::selection { background: var(--green-soft-2); }
+
+/* ---- Scrollbars (warm, subtle) ---- */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(22,38,31,.16); border-radius: 99px; border: 3px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: rgba(22,38,31,.28); background-clip: content-box; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ---- Utilities ---- */
+.tnum { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+.muted { color: var(--muted); }
+.tiny { font-size: var(--fs-tiny); }
+.row { display: flex; align-items: center; }
+.hr { height: 1px; background: var(--line); border: none; margin: 0; }
+.avatar { border-radius: var(--radius-pill); display: grid; place-items: center; font-weight: 700; color: #fff; flex: 0 0 auto; }
+
+/* ---- App stage (full-viewport warm canvas) ---- */
+.stage {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 50% -8%, rgba(47,141,104,.07), transparent 60%),
+    var(--bg);
+  display: flex; flex-direction: column;
+}
+
+/* ---- Motion ---- */
+.fade-up { animation: fadeUp .42s cubic-bezier(.2,.7,.3,1); }
+@keyframes fadeUp { from { transform: translateY(9px); } to { transform: none; } }
+.spin { animation: spin 2.4s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.pulse-dot { animation: pdot 1.6s ease-in-out infinite; }
+@keyframes pdot { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+.rec-live { animation: rec 1.3s steps(2) infinite; }
+@keyframes rec { 50% { opacity: .25; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up, .spin, .pulse-dot, .rec-live { animation: none; }
+}
